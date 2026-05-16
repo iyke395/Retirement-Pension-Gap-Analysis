@@ -24,6 +24,11 @@ That's a **43-person gap** — a 28.7% shortfall — at exactly the wrong moment
 | **Flip Card (Hidden)** | "TAP TO SEE COST" button with glowing hint — pension cost hidden by default |
 | **Flip Card (Revealed)** | ₦3.75M pension obligation surfaces on demand |
 
+<img width="772" height="432" alt="Screenshot 2026-05-14 103151" src="https://github.com/user-attachments/assets/dc10e9e6-b785-47b8-90df-934739f8e956" />
+
+
+<img width="773" height="436" alt="Screenshot 2026-05-14 103457" src="https://github.com/user-attachments/assets/8f7bc7ff-08a8-41fc-b29f-8e8c70208c8d" />
+
 ---
 
 ## Key Findings
